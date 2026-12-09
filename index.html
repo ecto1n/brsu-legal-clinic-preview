@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      try {
+        var s = localStorage.getItem('color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        } else if (s === 'system') {
+          document.querySelector('meta[name="color-scheme"]').content = 'light dark';
+        }
+      } catch (e) {}
+    </script>
+    <title>Юридическая клиника БрГУ им. А. С. Пушкина</title>
+    <meta
+      name="description"
+      content="Бесплатная юридическая помощь в Бресте. Опишите ситуацию текстом или голосом — консультанты назначат встречу или ответят онлайн."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Onest:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23060607'/%3E%3Cpath d='M16 7v18M9 11h14M10 25h12' stroke='%23FFFFFF' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="/brsu-legal-clinic-preview/assets/index-BZ64WFrh.js"></script>
+    <link rel="stylesheet" crossorigin href="/brsu-legal-clinic-preview/assets/index-Dr7zRdTa.css">
+  </head>
+  <body class="text-ink antialiased selection:bg-accent-soft selection:text-ink">
+    <div id="root"></div>
+  </body>
+</html>
